@@ -50,7 +50,7 @@ I wrote 10 SQL queries to answer specific business questions:
 ## Key Findings
 - Clothing generates $104,264 in revenue — 44% of total — but has mixed review ratings worth investigating
 - Subscribers and non-subscribers spend almost the same ($59.49 vs $59.87) — the loyalty program isn't driving higher spend
-- Subscribers use promo codes 100% of the time vs 21.9% for non-subscribers — the discount budget is entirely concentrated on already-loyal customers
+- Subscriber vs non-subscriber avg spend is nearly identical ($59.49 vs $59.87) — the loyalty program isn't driving higher spend, suggesting the subscription model needs rethinking
 - Revenue is nearly identical across all 4 seasons — no peak period, so marketing spend can be distributed evenly
 - The top 20% of customers account for 31% of total revenue — a mild concentration worth monitoring
 
