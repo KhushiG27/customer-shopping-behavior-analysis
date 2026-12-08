@@ -12,7 +12,7 @@ I wanted to explore a real retail problem — specifically: who are the most val
 | Pandas | Data manipulation |
 | Matplotlib & Seaborn | Charts and plots |
 | SQLite | Business questions via SQL queries |
-| Power BI | Interactive dashboard (coming soon) |
+| Power BI | Interactive dashboard (3 pages: Overview, Customer Segments, Product Performance)|
 
 ## Dataset
 - **Source:** [Customer Shopping Behavior Dataset (Kaggle)](https://www.kaggle.com/datasets/iamsouravbanerjee/customer-shopping-trends-dataset)
@@ -53,6 +53,13 @@ I wrote 10 SQL queries to answer specific business questions:
 - Subscribers use promo codes 100% of the time vs 21.9% for non-subscribers — the discount budget is entirely concentrated on already-loyal customers
 - Revenue is nearly identical across all 4 seasons — no peak period, so marketing spend can be distributed evenly
 - The top 20% of customers account for 31% of total revenue — a mild concentration worth monitoring
+
+## Dashboard
+Built an interactive Power BI dashboard with 3 pages:
+
+- **Overview** — Total revenue ($233K), total customers (3.9K), avg order value ($59.76), revenue by category and seasonal revenue breakdown
+- **Customer Segments** — Avg spend by subscription status, loyalty tier distribution, promo code usage by subscription
+- **Product Performance** — Top items by revenue, avg review rating by category, revenue by season
 
 ## How to Run
 1. Open [Google Colab](https://colab.research.google.com)
