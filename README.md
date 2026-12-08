@@ -1,58 +1,43 @@
-# 🛍️ Customer Shopping Behavior Analysis
+# Customer Shopping Behavior Analysis
 
-An end-to-end data analysis project exploring customer purchasing patterns, loyalty segments, and business recommendations using Python and SQL.
+An analysis of 3,900 retail transactions to understand what drives customer spending, how loyalty segments behave, and where the business can improve revenue and retention.
 
----
+## What This Project Is About
+I wanted to explore a real retail problem — specifically: who are the most valuable customers, what do they buy, and are the current loyalty and discount strategies actually working? The findings surprised me in a few places.
 
-## 📌 Project Overview
-
-This project analyzes 3,900 retail customer transactions to answer real business questions around revenue, customer segmentation, product quality, and engagement. The goal is to translate raw data into actionable insights a business can use.
-
----
-
-## 🛠️ Tools & Technologies
-
-| Tool | Purpose |
-|------|---------|
+## Tools Used
+| Tool | What I Used It For |
+|---|---|
 | Python (Google Colab) | Data cleaning, EDA, visualization |
 | Pandas | Data manipulation |
 | Matplotlib & Seaborn | Charts and plots |
-| SQLite | SQL-based business analysis |
+| SQLite | Business questions via SQL queries |
+| Power BI | Interactive dashboard (coming soon) |
 
----
-
-## 📂 Project Structure
-
-customer-shopping-behavior-analysis/ │ ├── customer_shopping_analysis.ipynb # Main notebook (cleaning + EDA + SQL) └── README.md # Project documentation
-
----
-
-## 📊 Dataset
-
-- **Source:** Customer Shopping Behavior Dataset
-- **Size:** 3,900 rows × 18 columns
+## Dataset
+- **Source:** [Customer Shopping Behavior Dataset (Kaggle)](https://www.kaggle.com/datasets/iamsouravbanerjee/customer-shopping-trends-dataset)
+- **Size:** 3,900 rows, 18 columns
 - **Key fields:** Age, Gender, Item Purchased, Category, Purchase Amount, Season, Review Rating, Subscription Status, Payment Method, Frequency of Purchases, Previous Purchases
 
----
+## What I Did
 
-## 🔍 Analysis Breakdown
-
-### 1. Data Cleaning
+### Data Cleaning
 - Standardized column names and text values
 - Created boolean flags for Yes/No columns
-- Built age groups and loyalty tiers for segmentation
+- Built age groups and loyalty tiers based on purchase history for segmentation
 
-### 2. Exploratory Data Analysis
-- Customer demographics (gender split, age distribution)
+### Exploratory Data Analysis
+- Customer demographics — gender split and age distribution
 - Purchase amount distribution and average spend by age group
 - Revenue by category and top 10 purchased items
 - Seasonal revenue patterns and category heatmap
 - Subscription and discount impact on spending
 - Loyalty tier distribution and average spend
 
-### 3. SQL Analysis (10 Business Questions)
+### SQL Analysis
+I wrote 10 SQL queries to answer specific business questions:
 1. Which categories generate the most revenue?
-2. Do subscribers spend more than non-subscribers per category?
+2. Do subscribers spend more than non-subscribers?
 3. Which states are the top 5 by total revenue?
 4. What shipping method do high-value customers prefer?
 5. What percentage of customers used promo codes by subscription status?
@@ -62,32 +47,19 @@ customer-shopping-behavior-analysis/ │ ├── customer_shopping_analysis.ip
 9. How do loyalty tiers differ in discount and promo usage?
 10. What share of revenue comes from the top 20% of customers?
 
----
+## Key Findings
+- Clothing generates $104,264 in revenue — 44% of total — but has mixed review ratings worth investigating
+- Subscribers and non-subscribers spend almost the same ($59.49 vs $59.87) — the loyalty program isn't driving higher spend
+- Subscribers use promo codes 100% of the time vs 21.9% for non-subscribers — the discount budget is entirely concentrated on already-loyal customers
+- Revenue is nearly identical across all 4 seasons — no peak period, so marketing spend can be distributed evenly
+- The top 20% of customers account for 31% of total revenue — a mild concentration worth monitoring
 
-## 💡 Key Findings
-
-| # | Finding | Recommendation |
-|---|---------|----------------|
-| 1 | Clothing dominates revenue but has mixed review ratings | Review low-rated clothing items for quality issues |
-| 2 | Subscribers spend more on average than non-subscribers | Invest in converting non-subscribers with a loyalty program |
-| 3 | Promo codes are used more by subscribers | Redirect discount budget toward non-subscribers to drive conversion |
-| 4 | Revenue is consistent across all 4 seasons | Marketing budget can be distributed evenly year-round |
-| 5 | Some high-volume items have ratings below 3.5 | Flag these for supplier review before they hurt retention |
-| 6 | Champion tier customers (41+ purchases) exist in good numbers | Create exclusive perks for this tier to reduce churn |
-
----
-
-## ▶️ How to Run
-
+## How to Run
 1. Open [Google Colab](https://colab.research.google.com)
 2. Upload `customer_shopping_analysis.ipynb`
-3. Run all cells in order (`Runtime → Run all`)
-4. No additional setup needed — dataset loads directly from GitHub
+3. Run all cells in order (Runtime → Run all)
+4. Dataset loads directly from GitHub — no additional setup needed
 
----
-
-## 👤 Author
-
-**Khushi Gupta**
-Aspiring Data Analyst
+## Author
+**Khushi Gupta** — Aspiring Data Analyst
 [GitHub](https://github.com/KhushiG27)
